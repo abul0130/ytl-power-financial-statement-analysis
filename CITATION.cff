@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "YTL Power International Berhad — Financial Statement Analysis, FY2021–FY2025 (BFC2143)"
+message: "If you use this assignment, please cite it as below."
+type: report
+authors:
+  - family-names: Hosen
+    given-names: Abul
+    orcid: https://orcid.org/0009-0008-4987-6077
+    affiliation: Albukhary International University
+  - family-names: Mohd Nasir
+    given-names: Nurasyiqin Syamimi binti
+    affiliation: Albukhary International University
+  - family-names: Omar
+    given-names: Nursyuhaidah binti
+    affiliation: Albukhary International University
+license: CC-BY-4.0
